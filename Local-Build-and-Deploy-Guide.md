@@ -1,16 +1,25 @@
 To deploy this package to Atmosphere one needs permission. I am currently trying to move this package to a Meteor Organization while keeping the stars and download stats. I have filed an issue on the Meteor Github issue tracker. I will however write the guide assuming permission.
 
 1) git clone the repo into a local file dir
+
 2) Add these lines in your .bashrc or .zshrc when testing (assuming meteor-leaflet is in /foo/bar) - this will use the local package and not the Atmosphere package
 ```bash
 # for meteor local package development
 export PACKAGE_DIRS=/foo/bar
 ```
+
 3) git clone the meteor-leaflet-demo app into a local dir
+
 4) Changing the base library might not automatically change the behaviour in the app but in that case run - meteor update
+
 5) Ensure you have git branched meteor-leaflet and submit your PR while done (remember to increment the semver of the package - unless just a readme update)
+
 6) The PR will be reviewed and merged by another team member (most likely the owner)
+
 7) Tag the release (Atmosphere doesn't require it but it is best practice)
+
 8) In the meteor-leaflet dir - login to your meteor account (if not already)
+
 9) run this command on the CLI in the meteor-leaflet dir: meteor publish OR if you are just updating the readme: meteor publish --update
-11) Comment out the line added in your .zshrc or .bashrc in step 2 when done
+
+10) Comment out the line added in your .zshrc or .bashrc in step 2 when done
