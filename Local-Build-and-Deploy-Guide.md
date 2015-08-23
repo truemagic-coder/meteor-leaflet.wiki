@@ -12,7 +12,8 @@ To deploy this package to Atmosphere one needs permission. I am currently trying
 
 4. After making changes in meteor-leaflet run following command in the meteor-leaflet-demo folder:
   ```bash
-meteor update
+    meteor update
+  ```
 
 5. Ensure you have git branched meteor-leaflet and submit your PR while done (remember to increment the semver of the package - unless just a readme update)
 
@@ -22,6 +23,13 @@ meteor update
 
 8. In the meteor-leaflet dir - login to your meteor account (if not already)
 
-9. run this command on the CLI in the meteor-leaflet dir: meteor publish OR if you are just updating the readme: meteor publish --update
+9a. run this command on the CLI in the meteor-leaflet dir if updating code: 
+  ```bash
+    meteor publish 
+  ```
 
+9b. run this command if you are just updating the readme: 
+  ```bash
+    meteor publish --update
+  ```
 10. Comment out the line added in your .zshrc or .bashrc in step 2 when done
