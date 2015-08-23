@@ -10,7 +10,9 @@ To deploy this package to Atmosphere one needs permission. I am currently trying
 
 3. git clone the meteor-leaflet-demo app into a local dir
 
-4. Changing the base library might not automatically change the behaviour in the app but in that case run - meteor update
+4. After making changes in meteor-leaflet run following command in the meteor-leaflet-demo folder:
+  ```bash
+meteor update
 
 5. Ensure you have git branched meteor-leaflet and submit your PR while done (remember to increment the semver of the package - unless just a readme update)
 
