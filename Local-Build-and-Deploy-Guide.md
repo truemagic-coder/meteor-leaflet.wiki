@@ -32,4 +32,4 @@ To deploy this package to Atmosphere one needs permission. I am currently trying
   ```bash
     meteor publish --update
   ```
-10. Comment out the line added in your .zshrc or .bashrc in step 2 when done
+final step: Comment out the line added in your .zshrc or .bashrc in step 2 when done
